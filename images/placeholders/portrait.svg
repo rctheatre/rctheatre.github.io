@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100" fill="none">
+  <defs>
+    <linearGradient id="field" x1="0" y1="0" x2="900" y2="1100" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f0815"/>
+      <stop offset=".52" stop-color="#2c1742"/>
+      <stop offset="1" stop-color="#0b0610"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0" cy="0" r="1" gradientTransform="translate(280 300) rotate(65) scale(630 450)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#623189" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#623189" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path d="M0 0h900v1100H0z" fill="url(#field)"/>
+  <path d="M0 0h900v1100H0z" fill="url(#light)"/>
+  <path d="M36 60V36h24m780 0h24v24M36 1040v24h24m780 0h24v-24" stroke="#e5d8ef" stroke-opacity=".1"/>
+  <text x="60" y="1028" fill="#bba8ca" font-family="Arial, sans-serif" font-size="14" letter-spacing="3">PRODUCTION PHOTO</text>
+</svg>

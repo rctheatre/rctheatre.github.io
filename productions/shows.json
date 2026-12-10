@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "curtain-call-karaoke",
+    "title": "Curtain Call Karaoke",
+    "status": "Coming soon",
+    "dates": "January 30, 2027 at 7:00 p.m.",
+    "intro": "Get ready to sing your favorite show tunes.",
+    "description": "Join Rexburg Community Theatre for Curtain Call Karaoke. More details will be announced as the date draws nearer.",
+    "poster": "images/shows/2027-karaoke-night.png",
+    "venue": "Romance Theater",
+    "ticketUrl": "",
+    "cast": []
+  },
+  {
+    "slug": "joseph",
+    "title": "Joseph and the Amazing Technicolor Dreamcoat",
+    "status": "Coming soon",
+    "dates": "Coming summer 2027",
+    "intro": "Rexburg Community Theatre brings Joseph and the Amazing Technicolor Dreamcoat to the stage.",
+    "description": "More details will be announced as the date draws nearer.",
+    "poster": "images/shows/2027-joseph.jpg",
+    "venue": "",
+    "ticketUrl": "",
+    "cast": []
+  },
+  {
+    "slug": "much-ado-about-nothing",
+    "title": "Much Ado About Nothing",
+    "status": "Coming soon",
+    "dates": "July 23–24, 2027",
+    "intro": "Rexburg Community Theatre presents William Shakespeare’s romantic comedy.",
+    "description": "Auditions are May 7, 2027, with callbacks on May 8. Performances are July 23 and 24, 2027. More details will be announced as the date draws nearer.",
+    "poster": "images/shows/2027-much-ado-about-nothing.png",
+    "venue": "",
+    "ticketUrl": "",
+    "cast": []
+  },
+  {
+    "slug": "broadway-spectacular",
+    "title": "Broadway Spectacular",
+    "status": "Coming soon",
+    "dates": "September 25, 2027 at 7:00 p.m.",
+    "intro": "Join Rexburg Community Theatre for Broadway Spectacular.",
+    "description": "Save the date for Broadway Spectacular at the Romance Theater. More details will be announced as the date draws nearer.",
+    "poster": "images/shows/2027-broadway-spectacular.png",
+    "venue": "Romance Theater, 2 E Main St., Rexburg, ID",
+    "ticketUrl": "",
+    "cast": []
+  },
+  {
+    "slug": "music-man-jr",
+    "title": "The Music Man Jr.",
+    "status": "Coming soon",
+    "dates": "Coming in 2027",
+    "intro": "Rexburg Community Theatre presents The Music Man Jr.",
+    "description": "More details will be announced as the date draws nearer.",
+    "poster": "images/shows/2027-music-man-jr.jpg",
+    "venue": "",
+    "ticketUrl": "",
+    "cast": []
+  }
+]
