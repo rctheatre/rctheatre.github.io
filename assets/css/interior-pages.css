@@ -26,7 +26,7 @@
 .faq-sidebar nav > a { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 47px; width: 100%; padding-block: 10px; text-decoration: none; border-bottom: 1px solid var(--line); font-size: 14px; }
 .faq-sidebar nav > a:hover, .faq-sidebar nav > a:focus-visible { color: var(--gold); }
 .sidebar-note { margin-top: 38px; padding: 25px 22px; border-radius: 15px 20px 16px 20px; background: var(--purple-deep); }
-.sidebar-note h2, .sidebar-note h3 { font-size: 23px; line-height: 1.15; font-weight: 400; letter-spacing: -.035em; word-spacing: 0.1em; }
+.sidebar-note h2, .sidebar-note h3 { font-size: 23px; line-height: 1.15; font-weight: 400; letter-spacing: -.02em; word-spacing: 0.1em; }
 .sidebar-note p { margin-top: 12px; font-size: 13px; line-height: 1.75; color: var(--muted); }
 .sidebar-note > .eyebrow { margin-top: 0; color: var(--gold); font-size: 10px; }
 .sidebar-note a { display: inline-block; padding-block: 8px; margin-top: 8px; font-size: 12px; color: var(--gold); overflow-wrap: anywhere; }
@@ -74,16 +74,12 @@
 .giving-copy .section-kicker { margin-bottom: 36px; }
 .giving-copy h2 { font-size: clamp(48px, 5vw, 74px); font-weight: 400; line-height: 1.03; }
 .giving-copy > p:not(.section-kicker) { margin-top: 28px; max-width: 470px; font-size: 16px; line-height: 1.8; color: var(--muted); }
-.giving-panel { padding: 40px; border: 1px solid #ffffff30; border-radius: 24px; background: var(--black); }
-.giving-panel h3 { font-size: 34px; line-height: 1.1; font-weight: 400; letter-spacing: -.045em; word-spacing: 0.1em; }
-.giving-panel > p { color: var(--muted); font-size: 13px; line-height: 1.7; margin-top: 13px; }
-.giving-amounts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 28px; }
-.gift-amount { display: flex; flex-direction: column; align-items: start; justify-content: space-between; gap: 20px; padding: 23px; min-height: 140px; background: var(--surface); border: 1px solid #ffffff42; border-radius: 12px; text-decoration: none; transition: color .2s, background-color .2s, border-color .2s; }
-.gift-amount > span:first-child { font-size: clamp(32px, 3.2vw, 47px); font-weight: 400; line-height: 1; letter-spacing: -.065em; word-spacing: 0.1em; }
-.gift-amount > span:last-child { font-size: 12px; line-height: 1.5; }
-.gift-amount-featured { border-color: var(--gold); }
-.gift-amount:hover { background: var(--gold); border-color: var(--gold); color: var(--black); }
-.gift-amount:focus-visible { outline-color: var(--gold); outline-offset: 5px; }
+.giving-panel { padding: clamp(32px, 4vw, 52px); border: 1px solid #ffffff30; border-radius: 24px 70px 24px 24px; background: linear-gradient(145deg, #29143a, var(--black) 80%); }
+.giving-panel .giving-panel-label { color: var(--gold); font-size: 11px; font-weight: 600; letter-spacing: .12em; line-height: 1.5; text-transform: uppercase; }
+.giving-panel h3 { margin-top: 24px; font-size: clamp(38px, 4vw, 54px); line-height: 1.05; font-weight: 400; letter-spacing: -.02em; }
+.giving-panel .giving-panel-copy { max-width: 390px; margin-top: 20px; color: #e2d4ec; font-size: 15px; line-height: 1.75; }
+.giving-panel .button { margin-top: 30px; }
+.giving-panel .giving-panel-note { margin-top: 16px; color: var(--muted); font-size: 12px; line-height: 1.6; }
 .donation-impact { padding-block: 90px; }
 .donation-impact > .section-kicker { margin-bottom: 45px; }
 .donation-impact > h2 { font-size: clamp(42px, 5.2vw, 76px); font-weight: 400; margin-bottom: 50px; }
@@ -105,8 +101,6 @@
 
 @media (max-width: 1100px) {
   .faq-layout { grid-template-columns: 210px minmax(0, 1fr); gap: 55px; }
-  .giving-panel { padding: 28px; }
-  .gift-amount { padding: 20px; }
   .donation-hero-photo { min-height: 520px; border-top-right-radius: 80px; }
   .sponsor-layout { gap: 55px; }
 }
@@ -137,8 +131,6 @@
   .giving-copy > p:not(.section-kicker) { max-width: 650px; }
   .giving-copy .section-kicker { margin-bottom: 28px; }
   .giving-panel { max-width: 650px; width: 100%; padding: 35px; }
-  .gift-amount { min-height: 135px; }
-  .gift-amount > span:first-child { font-size: 44px; }
   .impact-grid { gap: 28px; }
   .impact-item h3 { font-size: 30px; }
   .sponsor-layout { grid-template-columns: 1fr; gap: 30px; }
@@ -173,12 +165,8 @@
   .donation-giving-layout { gap: 32px; }
   .giving-copy h2 { font-size: clamp(39px, 10vw, 57px); }
   .giving-copy > p:not(.section-kicker) { font-size: 14px; margin-top: 24px; }
-  .giving-panel { padding: 26px 20px; border-radius: 18px; }
-  .giving-panel h3 { font-size: 29px; }
-  .giving-amounts { gap: 11px; margin-top: 24px; }
-  .gift-amount { padding: 19px 16px; min-height: 126px; }
-  .gift-amount > span:first-child { font-size: 36px; }
-  .gift-amount > span:last-child { font-size: 11px; }
+  .giving-panel { padding: 32px 25px; border-radius: 18px 52px 18px 18px; }
+  .giving-panel h3 { font-size: 38px; }
   .impact-grid { grid-template-columns: 1fr; gap: 32px; }
   .impact-item { padding-top: 23px; }
   .impact-item h3 { margin-top: 18px; font-size: 32px; }
@@ -277,7 +265,7 @@
 .ticket-hero-image figcaption { position: absolute; right: 20px; bottom: 20px; color: #fff; font-size: 10px; letter-spacing: .1em; word-spacing: 0.1em; text-transform: uppercase; text-shadow: 0 1px 8px #000; }
 .ticket-availability { padding-block: 95px; background: var(--purple-deep); }
 .ticket-availability-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
-.ticket-availability h2, .ticket-details h2, .ticket-help h2 { margin-top: 28px; font-size: clamp(42px, 5vw, 72px); font-weight: 400; line-height: 1.03; letter-spacing: -.045em; word-spacing: 0.1em; }
+.ticket-availability h2, .ticket-details h2, .ticket-help h2 { margin-top: 28px; font-size: clamp(42px, 5vw, 72px); font-weight: 400; line-height: 1.03; letter-spacing: -.02em; word-spacing: 0.1em; }
 .ticket-availability h2 span { color: var(--gold); }
 .ticket-status { padding: 34px; border: 1px solid #ffffff38; border-radius: 22px; background: #0003; }
 .ticket-status-label { display: flex; gap: 10px; align-items: center; color: var(--gold); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; word-spacing: 0.1em; }
