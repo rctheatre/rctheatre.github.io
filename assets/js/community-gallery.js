@@ -2,7 +2,7 @@
   'use strict';
 
   // Browsers cannot list a static site's directory, so keep this photo list in sync
-  // with images/show-images. 30.jpg is the fixed lead image's original.
+  // with images/show-images.
   const photos = [
     "1.jpg",
     "10.jpg",
