@@ -345,6 +345,8 @@
 .production-show-copy { padding-top: 20px; }
 .production-show-copy h2 { margin-top: 30px; }
 .production-show-copy > p:not(.section-kicker) { color: var(--muted); line-height: 1.8; margin: 25px 0 40px; }
+.production-show-copy > p:not(.section-kicker):has(+ ul) { margin-bottom: 8px; }
+.production-show-copy > p + ul { margin-top: 0; }
 .cast-pages { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 35px 0 20px; }
 .cast-pages img { display: block; width: 100%; height: auto; }
 .production-team > p:not(.section-kicker) { margin-top: 20px; line-height: 1.7; }
