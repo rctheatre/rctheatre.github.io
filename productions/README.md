@@ -4,6 +4,8 @@ The production editor runs on your computer. It does not publish changes itself.
 
 1. Open `tools/production-editor.html` in Chrome or Edge. Choose the website root folder and allow the browser to edit it.
 2. Edit a production or select **Add production**. Enter the page name, show details, and any cast members. Use **Move up** and **Move down** to set the order shown on the homepage and shows page.
+The **About the show** field supports bold, italic, links, and bulleted lists using its formatting buttons. Leave a blank line between paragraphs or before and after a list. Select bullet lines and use **Indent bullet** or **Outdent bullet** to adjust their nesting. For links, replace `https://example.com` with the destination.
+
 3. Choose a poster from your computer and enter its year. When you save, the editor copies it to `images/shows/` with a filename such as `2027-joseph.jpg`.
 4. Select **Save changes**. The editor updates the productions file, homepage, shows page, and production pages. Preview the site and publish the changed files in the usual way.
 
